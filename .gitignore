@@ -1,0 +1,122 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# -------------------------
+# Distribution / Packaging
+# -------------------------
+.Python
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# -------------------------
+# Virtual Environments
+# -------------------------
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# -------------------------
+# PyInstaller
+# -------------------------
+# PyInstaller often creates a build/ and dist/ folder, but keeping them here anyway
+# in case custom paths are used.
+*.spec
+__pyinstaller_temp/
+*.manifest
+
+# If PyInstaller creates temporary working files
+pyinstaller-temp/
+pyi-build/
+pyi-dist/
+
+# -------------------------
+# Installer logs
+# -------------------------
+pip-log.txt
+pip-delete-this-directory.txt
+
+# -------------------------
+# Testing / Coverage
+# -------------------------
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+pytest_cache/
+coverage.xml
+*.cover
+*.py,cover
+
+# -------------------------
+# Jupyter Notebook
+# -------------------------
+.ipynb_checkpoints
+
+# -------------------------
+# Type Checking
+# -------------------------
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+
+# -------------------------
+# Logs
+# -------------------------
+*.log
+
+# -------------------------
+# IDEs / Editors
+# -------------------------
+# PyCharm
+.idea/
+
+# VSCode
+.vscode/
+
+# -------------------------
+# Documentation
+# -------------------------
+docs/_build/
+
+# -------------------------
+# OS Files
+# -------------------------
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# -------------------------
+# Database (if applicable)
+# -------------------------
+db.sqlite3
+*.db
